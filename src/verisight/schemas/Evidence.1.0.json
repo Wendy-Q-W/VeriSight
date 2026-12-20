@@ -1,0 +1,80 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "evidence_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,100}$",
+      "title": "Evidence Id",
+      "type": "string"
+    },
+    "material_id": {
+      "title": "Material Id",
+      "type": "string"
+    },
+    "page_index": {
+      "maximum": 11,
+      "minimum": 0,
+      "title": "Page Index",
+      "type": "integer"
+    },
+    "bbox_xyxy_normalized": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Bbox Xyxy Normalized",
+      "type": "array"
+    },
+    "raw_text": {
+      "maxLength": 5000,
+      "title": "Raw Text",
+      "type": "string"
+    },
+    "normalized_value": {
+      "default": null,
+      "title": "Normalized Value"
+    },
+    "fact_key": {
+      "title": "Fact Key",
+      "type": "string"
+    },
+    "extraction_method": {
+      "enum": [
+        "structured",
+        "paddleocr",
+        "pdf_text",
+        "manual"
+      ],
+      "title": "Extraction Method",
+      "type": "string"
+    },
+    "status": {
+      "default": "present",
+      "enum": [
+        "present",
+        "missing_confirmed",
+        "unreadable",
+        "unknown"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "coverage_confirmed": {
+      "default": false,
+      "title": "Coverage Confirmed",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "evidence_id",
+    "material_id",
+    "page_index",
+    "bbox_xyxy_normalized",
+    "raw_text",
+    "fact_key",
+    "extraction_method"
+  ],
+  "title": "Evidence",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

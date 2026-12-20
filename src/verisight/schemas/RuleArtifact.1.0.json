@@ -1,0 +1,59 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "rule_set_id": {
+      "title": "Rule Set Id",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "source_sha256": {
+      "title": "Source Sha256",
+      "type": "string"
+    },
+    "ir_sha256": {
+      "title": "Ir Sha256",
+      "type": "string"
+    },
+    "artifact_sha256": {
+      "title": "Artifact Sha256",
+      "type": "string"
+    },
+    "engine_version": {
+      "title": "Engine Version",
+      "type": "string"
+    },
+    "dependency_manifest": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Dependency Manifest",
+      "type": "object"
+    },
+    "built_at": {
+      "title": "Built At",
+      "type": "string"
+    },
+    "ir": {
+      "additionalProperties": true,
+      "title": "Ir",
+      "type": "object"
+    }
+  },
+  "required": [
+    "rule_set_id",
+    "version",
+    "source_sha256",
+    "ir_sha256",
+    "artifact_sha256",
+    "engine_version",
+    "dependency_manifest",
+    "built_at",
+    "ir"
+  ],
+  "title": "RuleArtifact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,62 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "key": {
+      "pattern": "^[a-z][a-z0-9_.]{0,100}$",
+      "title": "Key",
+      "type": "string"
+    },
+    "value": {
+      "default": null,
+      "title": "Value"
+    },
+    "value_type": {
+      "default": "string",
+      "enum": [
+        "string",
+        "number",
+        "date",
+        "boolean"
+      ],
+      "title": "Value Type",
+      "type": "string"
+    },
+    "status": {
+      "default": "unknown",
+      "enum": [
+        "present",
+        "missing_confirmed",
+        "unreadable",
+        "unknown"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 100,
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "unit": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Unit"
+    }
+  },
+  "required": [
+    "key"
+  ],
+  "title": "Fact",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

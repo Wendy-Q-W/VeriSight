@@ -1,0 +1,247 @@
+{
+  "$defs": {
+    "Evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "evidence_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,100}$",
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "material_id": {
+          "title": "Material Id",
+          "type": "string"
+        },
+        "page_index": {
+          "maximum": 11,
+          "minimum": 0,
+          "title": "Page Index",
+          "type": "integer"
+        },
+        "bbox_xyxy_normalized": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "title": "Bbox Xyxy Normalized",
+          "type": "array"
+        },
+        "raw_text": {
+          "maxLength": 5000,
+          "title": "Raw Text",
+          "type": "string"
+        },
+        "normalized_value": {
+          "default": null,
+          "title": "Normalized Value"
+        },
+        "fact_key": {
+          "title": "Fact Key",
+          "type": "string"
+        },
+        "extraction_method": {
+          "enum": [
+            "structured",
+            "paddleocr",
+            "pdf_text",
+            "manual"
+          ],
+          "title": "Extraction Method",
+          "type": "string"
+        },
+        "status": {
+          "default": "present",
+          "enum": [
+            "present",
+            "missing_confirmed",
+            "unreadable",
+            "unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "coverage_confirmed": {
+          "default": false,
+          "title": "Coverage Confirmed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "material_id",
+        "page_index",
+        "bbox_xyxy_normalized",
+        "raw_text",
+        "fact_key",
+        "extraction_method"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "pattern": "^[a-z][a-z0-9_.]{0,100}$",
+          "title": "Key",
+          "type": "string"
+        },
+        "value": {
+          "default": null,
+          "title": "Value"
+        },
+        "value_type": {
+          "default": "string",
+          "enum": [
+            "string",
+            "number",
+            "date",
+            "boolean"
+          ],
+          "title": "Value Type",
+          "type": "string"
+        },
+        "status": {
+          "default": "unknown",
+          "enum": [
+            "present",
+            "missing_confirmed",
+            "unreadable",
+            "unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 100,
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        }
+      },
+      "required": [
+        "key"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "MaterialInput": {
+      "additionalProperties": false,
+      "properties": {
+        "material_id": {
+          "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+          "title": "Material Id",
+          "type": "string"
+        },
+        "role": {
+          "pattern": "^[a-z][a-z0-9_]{0,63}$",
+          "title": "Role",
+          "type": "string"
+        },
+        "path": {
+          "title": "Path",
+          "type": "string"
+        }
+      },
+      "required": [
+        "material_id",
+        "role",
+        "path"
+      ],
+      "title": "MaterialInput",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "task_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+      "title": "Task Id",
+      "type": "string"
+    },
+    "rule_set_id": {
+      "pattern": "^[a-z][a-z0-9-]{0,63}$",
+      "title": "Rule Set Id",
+      "type": "string"
+    },
+    "version": {
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "title": "Version",
+      "type": "string"
+    },
+    "product": {
+      "additionalProperties": true,
+      "title": "Product",
+      "type": "object"
+    },
+    "review_date": {
+      "title": "Review Date",
+      "type": "string"
+    },
+    "facts": {
+      "items": {
+        "$ref": "#/$defs/Fact"
+      },
+      "maxItems": 500,
+      "title": "Facts",
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "$ref": "#/$defs/Evidence"
+      },
+      "maxItems": 2000,
+      "title": "Evidence",
+      "type": "array"
+    },
+    "materials": {
+      "items": {
+        "$ref": "#/$defs/MaterialInput"
+      },
+      "maxItems": 12,
+      "title": "Materials",
+      "type": "array"
+    },
+    "provider": {
+      "default": "structured",
+      "enum": [
+        "structured",
+        "paddleocr",
+        "disabled"
+      ],
+      "title": "Provider",
+      "type": "string"
+    }
+  },
+  "required": [
+    "task_id",
+    "rule_set_id",
+    "version",
+    "product",
+    "review_date"
+  ],
+  "title": "AuditTask",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,51 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "material_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+      "title": "Material Id",
+      "type": "string"
+    },
+    "role": {
+      "pattern": "^[a-z][a-z0-9_]{0,63}$",
+      "title": "Role",
+      "type": "string"
+    },
+    "media_type": {
+      "enum": [
+        "image/png",
+        "image/jpeg",
+        "application/pdf"
+      ],
+      "title": "Media Type",
+      "type": "string"
+    },
+    "sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    },
+    "original_name": {
+      "maxLength": 120,
+      "title": "Original Name",
+      "type": "string"
+    },
+    "page_count": {
+      "maximum": 12,
+      "minimum": 1,
+      "title": "Page Count",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "material_id",
+    "role",
+    "media_type",
+    "sha256",
+    "original_name",
+    "page_count"
+  ],
+  "title": "Material",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
