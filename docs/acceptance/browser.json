@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "browser": "159.0.4402.55",
+  "provider": "paddleocr",
+  "decision": "pass",
+  "evidence_count": 6,
+  "pdf_page_index": 1,
+  "version_gate": true,
+  "rollback": true,
+  "feedback_classes": 3,
+  "introduced_errors": 1,
+  "javascript_errors": [],
+  "duration_seconds": 27.952
+}

@@ -1,0 +1,27 @@
+{
+  "python": "3.13.14",
+  "system": "Windows",
+  "structured_runs": 100,
+  "structured_median_ms": 2.603,
+  "structured_p95_ms": 3.335,
+  "ocr_runs": [
+    {
+      "mode": "cold",
+      "wall_seconds": 14.763,
+      "label": "pass",
+      "ocr_invocations": 4,
+      "cache_hits": 0,
+      "pages": 4
+    },
+    {
+      "mode": "cached",
+      "wall_seconds": 0.503,
+      "label": "pass",
+      "ocr_invocations": 0,
+      "cache_hits": 4,
+      "pages": 4
+    }
+  ],
+  "sampled_process_tree_peak_rss_bytes": 1136414720,
+  "memory_method": "Sum of RSS for this Python process and descendants every 50 ms; shared pages can be counted more than once; not an exact maximum or isolated CPU benchmark."
+}

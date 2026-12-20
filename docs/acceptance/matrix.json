@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "tested_source_commit": "31d4990",
+  "source_sha256": "016c8f02ba27f0f2ecf4135bc1256ab514e0bd25fe558bffbee5e8cc1706be01",
+  "scope": "Engine, tests, scripts and original examples. Cell package hashes describe the tested source snapshot; final documentation-complete distributions are checked separately. OCR tests are separately opt-in.",
+  "cells": [
+    {
+      "status": "PASS",
+      "system": "Windows",
+      "release": "10",
+      "python": "3.11.18",
+      "source_sha256": "016c8f02ba27f0f2ecf4135bc1256ab514e0bd25fe558bffbee5e8cc1706be01",
+      "tests": 106,
+      "passed": 105,
+      "skipped": 1,
+      "failures": 0,
+      "errors": 0,
+      "test_seconds": 18.755,
+      "packages": {
+        "wheel": {
+          "filename": "verisight-0.1.0-py3-none-any.whl",
+          "sha256": "81b50e645a3bc2920d805b5313ae2b0c866697f482e76bcddb87253df767a87e",
+          "status": "PASS"
+        },
+        "sdist": {
+          "filename": "verisight-0.1.0.tar.gz",
+          "sha256": "cc8c997f20ebd3986392114a265b58d9c09e6679b43b6399b687ddec278a1946",
+          "status": "PASS"
+        }
+      },
+      "lint": "PASS",
+      "types": "PASS",
+      "cell": "windows311-release",
+      "os_description": "Windows 11 host; older Python may report NT compatibility release 10"
+    },
+    {
+      "status": "PASS",
+      "system": "Windows",
+      "release": "11",
+      "python": "3.13.14",
+      "source_sha256": "016c8f02ba27f0f2ecf4135bc1256ab514e0bd25fe558bffbee5e8cc1706be01",
+      "tests": 106,
+      "passed": 105,
+      "skipped": 1,
+      "failures": 0,
+      "errors": 0,
+      "test_seconds": 15.234,
+      "packages": {
+        "wheel": {
+          "filename": "verisight-0.1.0-py3-none-any.whl",
+          "sha256": "be8b3395124ac7825cdf1bd49ad5b3c0a5bee90d3ec7fa304eb0b4641cfdb03c",
+          "status": "PASS"
+        },
+        "sdist": {
+          "filename": "verisight-0.1.0.tar.gz",
+          "sha256": "872b58a3adf0c993f354ef94b6927f1c66eea85e85e5f76a126f34b111475921",
+          "status": "PASS"
+        }
+      },
+      "lint": "PASS",
+      "types": "PASS",
+      "cell": "windows313-release",
+      "os_description": "Windows 11 host; older Python may report NT compatibility release 10"
+    },
+    {
+      "status": "PASS",
+      "system": "Linux",
+      "release": "6.8.0-155-generic",
+      "python": "3.11.18",
+      "source_sha256": "016c8f02ba27f0f2ecf4135bc1256ab514e0bd25fe558bffbee5e8cc1706be01",
+      "tests": 106,
+      "passed": 105,
+      "skipped": 1,
+      "failures": 0,
+      "errors": 0,
+      "test_seconds": 12.024,
+      "packages": {
+        "wheel": {
+          "filename": "verisight-0.1.0-py3-none-any.whl",
+          "sha256": "fff0ae4ad294faefdee4e0774eb8685aae8351eee4d29741881f35154821c5ce",
+          "status": "PASS"
+        },
+        "sdist": {
+          "filename": "verisight-0.1.0.tar.gz",
+          "sha256": "28c41aac28b2c2a78d8e62eb1c6f910c106a86560063a04e6240cb9e776300c2",
+          "status": "PASS"
+        }
+      },
+      "lint": "PASS",
+      "types": "PASS",
+      "cell": "ubuntu311-release",
+      "os_description": "Ubuntu 24.04.5 LTS, local QEMU guest"
+    },
+    {
+      "status": "PASS",
+      "system": "Linux",
+      "release": "6.8.0-155-generic",
+      "python": "3.13.18",
+      "source_sha256": "016c8f02ba27f0f2ecf4135bc1256ab514e0bd25fe558bffbee5e8cc1706be01",
+      "tests": 106,
+      "passed": 105,
+      "skipped": 1,
+      "failures": 0,
+      "errors": 0,
+      "test_seconds": 12.05,
+      "packages": {
+        "wheel": {
+          "filename": "verisight-0.1.0-py3-none-any.whl",
+          "sha256": "fff0ae4ad294faefdee4e0774eb8685aae8351eee4d29741881f35154821c5ce",
+          "status": "PASS"
+        },
+        "sdist": {
+          "filename": "verisight-0.1.0.tar.gz",
+          "sha256": "d11939980e4c60f9db537093d92bb56da82496fb89ef792842d1f853c05f7808",
+          "status": "PASS"
+        }
+      },
+      "lint": "PASS",
+      "types": "PASS",
+      "cell": "ubuntu313-release",
+      "os_description": "Ubuntu 24.04.5 LTS, local QEMU guest"
+    }
+  ]
+}

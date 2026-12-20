@@ -1,0 +1,1410 @@
+{
+  "review_date": "2026-12-18",
+  "development": {
+    "scope": "Installed dependency metadata; binary components retain their upstream notices. No third-party binaries or model weights are bundled in this source distribution.",
+    "packages": [
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "ast_serialize",
+        "version": "0.13.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "bcrypt",
+        "version": "5.1.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "boolean.py",
+        "version": "5.0",
+        "license_metadata": "BSD-2-Clause",
+        "license_filenames": [
+          "CHANGELOG.rst",
+          "LICENSE.txt",
+          "README.rst"
+        ]
+      },
+      {
+        "name": "build",
+        "version": "1.6.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "CacheControl",
+        "version": "0.15.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20",
+        "license_metadata": "MPL-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1",
+        "license_metadata": "MIT-0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "click",
+        "version": "8.5.1",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6",
+        "license_metadata": "License :: OSI Approved :: BSD License",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "cryptography",
+        "version": "51.0.1",
+        "license_metadata": "Apache-2.0 OR BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ]
+      },
+      {
+        "name": "cyclonedx-python-lib",
+        "version": "11.14.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "NOTICE",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "exceptions.cpython-313.pyc",
+          "exceptions.py",
+          "factories.cpython-313.pyc",
+          "factories.py",
+          "license.cpython-313.pyc",
+          "license.py"
+        ]
+      },
+      {
+        "name": "defusedxml",
+        "version": "0.7.1",
+        "license_metadata": "PSFL",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "fastapi",
+        "version": "0.168.3",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "filelock",
+        "version": "4.6.2",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "greenlet",
+        "version": "3.5.6",
+        "license_metadata": "MIT AND PSF-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.PSF"
+        ]
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "httpx",
+        "version": "0.29.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "idna",
+        "version": "3.22",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "invoke",
+        "version": "3.0.3",
+        "license_metadata": "BSD-2-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "librt",
+        "version": "0.17.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "license-expression",
+        "version": "30.4.4",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "AUTHORS.rst",
+          "CHANGELOG.rst",
+          "CODE_OF_CONDUCT.rst",
+          "INSTALLER",
+          "METADATA",
+          "NOTICE",
+          "README.rst",
+          "RECORD",
+          "WHEEL",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_pyahocorasick.ABOUT",
+          "_pyahocorasick.cpython-313.pyc",
+          "_pyahocorasick.py",
+          "apache-2.0.LICENSE",
+          "cc-by-4.0.LICENSE",
+          "license_key_index.json.ABOUT",
+          "scancode-licensedb-index.json",
+          "top_level.txt"
+        ]
+      },
+      {
+        "name": "markdown-it-py",
+        "version": "4.4.0",
+        "license_metadata": "License :: OSI Approved :: MIT License",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.markdown-it"
+        ]
+      },
+      {
+        "name": "mdurl",
+        "version": "0.1.2",
+        "license_metadata": "License :: OSI Approved :: MIT License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "msgpack",
+        "version": "1.2.4",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "COPYING"
+        ]
+      },
+      {
+        "name": "mypy",
+        "version": "2.5.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "mypy_extensions",
+        "version": "1.2.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.46.2",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "packageurl-python",
+        "version": "0.17.6",
+        "license_metadata": "MIT",
+        "license_filenames": []
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "license_metadata": "Apache-2.0 OR BSD-2-Clause",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "paramiko",
+        "version": "5.1.0",
+        "license_metadata": "LGPL-2.1",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pathspec",
+        "version": "1.1.1",
+        "license_metadata": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "license_metadata": "MIT-CMU",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pip",
+        "version": "26.3.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "AUTHORS.txt",
+          "COPYING",
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "LICENSE.md",
+          "LICENSE.txt",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "pip-requirements-parser",
+        "version": "32.0.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "mit.LICENSE"
+        ]
+      },
+      {
+        "name": "pip_api",
+        "version": "0.0.35",
+        "license_metadata": "Apache License\n                        Version 2.0, January 2004\n                     https://www.apache.org/licenses/\n\nTERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n1. Definitions.\n\n   \"License\" shall mean the terms and conditions for use, reproduction,\n   and distribution as defined by Sections 1 through 9 of this document.\n\n   \"Licensor\" shall mean the copyright owner or entity authorized by\n   the copyright owner that is granting the License.\n\n   \"Legal Entity\" shall mean the union of the acting entity and all\n   other entities that control, are controlled by, or are under common\n   control with that entity. For the purposes of this definition,\n   \"control\" means (i) the power, direct or indirect, to cause the\n   direction or management of such entity, whether by contract or\n   otherwise, or (ii) ownership of fifty percent (50%) or more of the\n   outstanding shares, or (iii) beneficial ownership of such entity.\n\n   \"You\" (or \"Your\") shall mean an individual or Legal Entity\n   exercising permissions granted by this License.\n\n   \"Source\" form shall mean the preferred form for making modifications,\n   including but not limited to software source code, documentation\n   source, and configuration files.\n\n   \"Object\" form shall mean any form resulting from mechanical\n   transformation or translation of a Source form, including but\n   not limited to compiled object code, generated documentation,\n   and conversions to other media types.\n\n   \"Work\" shall mean the work of authorship, whether in Source or\n   Object form, made available under the License, as indicated by a\n   copyright notice that is included in or attached to the work\n   (an example is provided in the Appendix below).\n\n   \"Derivative Works\" shall mean any work, whether in Source or Object\n   form, that is based on (or derived from) the Work and for which the\n   editorial revisions, annotations, elaborations, or other modifications\n   represent, as a whole, an original work of authorship. For",
+        "license_filenames": [
+          "LICENSE",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "pip_audit",
+        "version": "2.10.1",
+        "license_metadata": "License :: OSI Approved :: Apache Software License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "platformdirs",
+        "version": "4.16.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "playwright",
+        "version": "1.66.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "serverRegistry.js.LICENSE",
+          "utilsBundle.js.LICENSE",
+          "webp_codec.LICENSE"
+        ]
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "py-serializable",
+        "version": "2.2.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pycdlib",
+        "version": "1.23.0",
+        "license_metadata": "LGPL-2.1-only",
+        "license_filenames": [
+          "COPYING"
+        ]
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.0",
+        "license_metadata": "BSD-2-Clause",
+        "license_filenames": [
+          "AUTHORS",
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "PyNaCl",
+        "version": "1.6.2",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.libsodium.txt"
+        ]
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.4",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pypdfium2",
+        "version": "5.15.2",
+        "license_metadata": "BSD-3-Clause, Apache-2.0, dependency licenses",
+        "license_filenames": [
+          "Apache-2.0.txt",
+          "BSD-3-Clause.txt",
+          "CC-BY-4.0.txt",
+          "abseil.txt",
+          "agg23.txt",
+          "bigint.txt",
+          "brotli.txt",
+          "catapult.txt",
+          "cpu_features.txt",
+          "dragonbox-Apache2-LLVM.txt",
+          "dragonbox-Boost.txt",
+          "fast_float.txt",
+          "fdlibm.txt",
+          "fp16.txt",
+          "freetype.txt",
+          "harfbuzz.txt",
+          "highway.txt",
+          "icu.txt",
+          "inspector_protocol.txt",
+          "lcms.txt",
+          "libgcc_and_libstdc++.txt",
+          "libjpeg_turbo.ijg",
+          "libjpeg_turbo.md",
+          "libopenjpeg.txt",
+          "libpng.txt",
+          "libtiff.txt",
+          "libunwind.txt",
+          "libyuv.txt",
+          "llvm-libc.txt",
+          "musl.txt",
+          "pdfium-binaries.txt",
+          "pdfium.txt",
+          "simdutf.txt",
+          "strongtalk.txt",
+          "v8.txt",
+          "zlib.txt"
+        ]
+      },
+      {
+        "name": "pyproject_hooks",
+        "version": "1.3.3",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "python-multipart",
+        "version": "0.0.36",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "regex",
+        "version": "2026.12.10",
+        "license_metadata": "Apache-2.0 AND CNRI-Python",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      },
+      {
+        "name": "rich",
+        "version": "15.0.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "ruff",
+        "version": "0.17.8",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "setuptools",
+        "version": "84.2.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "LICENSE.txt",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "sortedcontainers",
+        "version": "2.4.0",
+        "license_metadata": "Apache 2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "tomli",
+        "version": "2.5.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "tomli_w",
+        "version": "1.2.0",
+        "license_metadata": "License :: OSI Approved :: MIT License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "types-PyYAML",
+        "version": "6.0.12.20261217",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "license_metadata": "PSF-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "uv",
+        "version": "0.14.0",
+        "license_metadata": "MIT OR Apache-2.0",
+        "license_filenames": [
+          "LICENSE-APACHE",
+          "LICENSE-MIT"
+        ]
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.58.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "wheel",
+        "version": "0.48.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      }
+    ]
+  },
+  "optional_ocr_windows": {
+    "scope": "Installed dependency metadata; binary components retain their upstream notices. No third-party binaries or model weights are bundled in this source distribution.",
+    "packages": [
+      {
+        "name": "aiohappyeyeballs",
+        "version": "2.7.1",
+        "license_metadata": "PSF-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "aiohttp",
+        "version": "3.14.5",
+        "license_metadata": "Apache-2.0 AND MIT",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "aiosignal",
+        "version": "1.4.0",
+        "license_metadata": "Apache 2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "aistudio_sdk",
+        "version": "0.3.9",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "bce-python-sdk",
+        "version": "0.9.84",
+        "license_metadata": "Apache License 2.0",
+        "license_filenames": []
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20",
+        "license_metadata": "MPL-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1",
+        "license_metadata": "MIT-0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "chardet",
+        "version": "7.7.0",
+        "license_metadata": "0BSD",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "click",
+        "version": "8.5.1",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6",
+        "license_metadata": "License :: OSI Approved :: BSD License",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "colorlog",
+        "version": "6.12.0",
+        "license_metadata": "MIT License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "crc32c",
+        "version": "2.9.post0",
+        "license_metadata": "LGPL-2.1-or-later",
+        "license_filenames": [
+          "AUTHORS.google-crc32c",
+          "LICENSE",
+          "LICENSE.google-crc32c",
+          "LICENSE.slice-by-8"
+        ]
+      },
+      {
+        "name": "cryptography",
+        "version": "51.0.1",
+        "license_metadata": "Apache-2.0 OR BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ]
+      },
+      {
+        "name": "filelock",
+        "version": "4.6.2",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "frozenlist",
+        "version": "1.8.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "fsspec",
+        "version": "2026.9.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "future",
+        "version": "1.0.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "hf-xet",
+        "version": "1.8.2",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "httpcore2",
+        "version": "2.18.1",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "httpx",
+        "version": "0.29.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "httpx2",
+        "version": "2.18.1",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "huggingface_hub",
+        "version": "2.8.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "idna",
+        "version": "3.22",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.md"
+        ]
+      },
+      {
+        "name": "imagesize",
+        "version": "2.0.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.rst"
+        ]
+      },
+      {
+        "name": "modelscope",
+        "version": "1.40.3",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "license_plate_detection_pipeline.cpython-313.pyc",
+          "license_plate_detection_pipeline.py"
+        ]
+      },
+      {
+        "name": "modelscope-hub",
+        "version": "0.7.3",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "multidict",
+        "version": "7.3.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "networkx",
+        "version": "3.7",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "numpy",
+        "version": "2.3.5",
+        "license_metadata": "Copyright (c) 2005-2025, NumPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions are\n met:\n\n     * Redistributions of source code must retain the above copyright\n        notice, this list of conditions and the following disclaimer.\n\n     * Redistributions in binary form must reproduce the above\n        copyright notice, this list of conditions and the following\n        disclaimer in the documentation and/or other materials provided\n        with the distribution.\n\n     * Neither the name of the NumPy Developers nor the names of any\n        contributors may be used to endorse or promote products derived\n        from this software without specific prior written permission.\n\n THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT\n OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n ----\n\n The NumPy repository and source distributions bundle several libraries that are\n compatibly licensed.  We list these here.\n\n Name: lapack-lite\n Files: numpy/linalg/lapack_lite/*\n License: BSD-3-Clause\n   For details, see numpy/linalg/lapack_lite/LICENSE.txt\n\n Name: dragon4\n Files: numpy/_core/src/multiarray/dragon4.c\n License: MIT\n   For license text, see numpy/_core/src/multiarray/dragon4.c\n\n Name: libdivide\n Files: num",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.md",
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "opencv-contrib-python",
+        "version": "4.10.0.84",
+        "license_metadata": "Apache 2.0",
+        "license_filenames": [
+          "LICENSE-3RD-PARTY.txt",
+          "LICENSE.txt",
+          "haarcascade_license_plate_rus_16stages.xml"
+        ]
+      },
+      {
+        "name": "opt-einsum",
+        "version": "3.3.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "packaging",
+        "version": "26.4",
+        "license_metadata": "Apache-2.0 OR BSD-2-Clause",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "paddleocr",
+        "version": "3.8.0",
+        "license_metadata": "Apache License 2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "paddlepaddle",
+        "version": "3.3.1",
+        "license_metadata": "Apache Software License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "paddlex",
+        "version": "3.8.0",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pandas",
+        "version": "3.1.2",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "BOTTLENECK_LICENCE",
+          "DATEUTIL_LICENSE",
+          "HAVEN_LICENSE",
+          "HAVEN_MIT",
+          "KLIB_LICENSE",
+          "LICENSE",
+          "LICENSE-APACHE",
+          "LICENSE-BOOST",
+          "LICENSE-MIT",
+          "MUSL_LICENSE",
+          "NUMPY_LICENSE",
+          "PACKAGING_LICENSE",
+          "PSF_LICENSE",
+          "PYPERCLIP_LICENSE",
+          "PYUPGRADE_LICENSE",
+          "SAS7BDAT_LICENSE",
+          "STATSBASE_JL_LICENSE",
+          "ULTRAJSON_LICENSE",
+          "XSIMD_LICENSE"
+        ]
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "license_metadata": "MIT-CMU",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pip",
+        "version": "26.3.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "AUTHORS.txt",
+          "COPYING",
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "LICENSE.md",
+          "LICENSE.txt",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "prettytable",
+        "version": "3.19.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "propcache",
+        "version": "0.5.4",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      },
+      {
+        "name": "protobuf",
+        "version": "7.37.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "py-cpuinfo",
+        "version": "9.0.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pyclipper",
+        "version": "1.4.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pycryptodome",
+        "version": "4.8.0",
+        "license_metadata": "BSD-2-Clause AND Unlicense AND MIT",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.rst"
+        ]
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "pypdfium2",
+        "version": "5.15.2",
+        "license_metadata": "BSD-3-Clause, Apache-2.0, dependency licenses",
+        "license_filenames": [
+          "Apache-2.0.txt",
+          "BSD-3-Clause.txt",
+          "CC-BY-4.0.txt",
+          "abseil.txt",
+          "agg23.txt",
+          "bigint.txt",
+          "brotli.txt",
+          "catapult.txt",
+          "cpu_features.txt",
+          "dragonbox-Apache2-LLVM.txt",
+          "dragonbox-Boost.txt",
+          "fast_float.txt",
+          "fdlibm.txt",
+          "fp16.txt",
+          "freetype.txt",
+          "harfbuzz.txt",
+          "highway.txt",
+          "icu.txt",
+          "inspector_protocol.txt",
+          "lcms.txt",
+          "libgcc_and_libstdc++.txt",
+          "libjpeg_turbo.ijg",
+          "libjpeg_turbo.md",
+          "libopenjpeg.txt",
+          "libpng.txt",
+          "libtiff.txt",
+          "libunwind.txt",
+          "libyuv.txt",
+          "llvm-libc.txt",
+          "musl.txt",
+          "pdfium-binaries.txt",
+          "pdfium.txt",
+          "simdutf.txt",
+          "strongtalk.txt",
+          "v8.txt",
+          "zlib.txt"
+        ]
+      },
+      {
+        "name": "python-bidi",
+        "version": "0.6.12",
+        "license_metadata": "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)",
+        "license_filenames": [
+          "AUTHORS.rst",
+          "COPYING",
+          "COPYING.LESSER",
+          "LICENSE-THIRD-PARTY.yml"
+        ]
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "AUTHORS.md",
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.2",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "regex",
+        "version": "2026.12.10",
+        "license_metadata": "Apache-2.0 AND CNRI-Python",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      },
+      {
+        "name": "ruamel.yaml",
+        "version": "0.19.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "safetensors",
+        "version": "0.8.0",
+        "license_metadata": "License :: OSI Approved :: Apache Software License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "setuptools",
+        "version": "84.2.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD",
+          "LICENSE.txt",
+          "__init__.cpython-313.pyc",
+          "__init__.py",
+          "_spdx.cpython-313.pyc",
+          "_spdx.py"
+        ]
+      },
+      {
+        "name": "shapely",
+        "version": "2.2.0",
+        "license_metadata": "BSD-3-Clause",
+        "license_filenames": [
+          "LICENSE.txt",
+          "LICENSE_GEOS",
+          "LICENSE_win32"
+        ]
+      },
+      {
+        "name": "six",
+        "version": "1.17.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.2",
+        "license_metadata": "MPL-2.0 AND MIT",
+        "license_filenames": [
+          "LICENCE"
+        ]
+      },
+      {
+        "name": "truststore",
+        "version": "0.10.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "license_metadata": "PSF-2.0",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "LICENSE_APACHE"
+        ]
+      },
+      {
+        "name": "ujson",
+        "version": "6.1.0",
+        "license_metadata": "BSD-3-Clause AND TCL",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.1",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "wcwidth",
+        "version": "0.9.6",
+        "license_metadata": "License :: OSI Approved :: MIT License",
+        "license_filenames": [
+          "LICENSE"
+        ]
+      },
+      {
+        "name": "wheel",
+        "version": "0.48.0",
+        "license_metadata": "MIT",
+        "license_filenames": [
+          "LICENSE.txt"
+        ]
+      },
+      {
+        "name": "yarl",
+        "version": "1.25.1",
+        "license_metadata": "Apache-2.0",
+        "license_filenames": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      }
+    ]
+  }
+}

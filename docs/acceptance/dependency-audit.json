@@ -1,0 +1,19 @@
+{
+  "review_date": "2026-12-18",
+  "status": "PASS",
+  "environments": [
+    {
+      "environment": "dev",
+      "packages": 75,
+      "known_vulnerabilities": 0,
+      "skipped": []
+    },
+    {
+      "environment": "ocr",
+      "packages": 75,
+      "known_vulnerabilities": 0,
+      "skipped": []
+    }
+  ],
+  "method": "pip-audit exact installed dependency pins, public PyPI advisories; no project content submitted. License inventory is docs/dependencies.json. Review project holder identity before publication."
+}

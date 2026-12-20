@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tested_source_commit": "31d4990",
+  "tests": 111,
+  "passed": 110,
+  "skipped": 1,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 53.049,
+  "python": "3.13.14",
+  "system": "Windows 11",
+  "actual_ocr_tests": 5,
+  "skip_reason": "POSIX symlink is paired with actual NTFS junction coverage.",
+  "warning": "One upstream Starlette/httpx deprecation warning; no failed checks."
+}
