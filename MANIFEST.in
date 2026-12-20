@@ -1,0 +1,12 @@
+include AUTHORS.md
+include LICENSE NOTICE README.md README.zh-CN.md CHANGELOG.md THIRD_PARTY_NOTICES.md
+recursive-include src *.py *.json *.html *.js *.css
+recursive-include docs *.md *.png *.json
+recursive-include examples *.md *.py *.yaml *.json *.png *.pdf
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include requirements *.txt *.json
+exclude PUBLIC_FILE_MANIFEST.json PUBLIC_CONTENT_AUDIT.json DELIVERY_REPORT.md
+prune dist
+prune build
+global-exclude *.pyc __pycache__

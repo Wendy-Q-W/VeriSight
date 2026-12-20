@@ -1,0 +1,30 @@
+name: Python acceptance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+        python: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ".[web,pdf,dev]"
+      - run: python scripts/platform_acceptance.py --out .local/acceptance
+      - run: python scripts/verify_public_tree.py
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install ".[web,pdf,dev]"
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/browser_e2e.py --out .local/browser

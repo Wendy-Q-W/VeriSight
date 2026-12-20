@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "scope": "Historical runtime edition: eight exact-hash cross-platform installs and core-only validation. Author edition: metadata-only refresh, unchanged src, two additional fresh Windows Python 3.13 wheel/sdist installs.",
+  "installations": [
+    {
+      "filename": "verisight-0.1.0-py3-none-any.whl",
+      "sha256": "804c7e3cdfb1c03d31c4c1f07f008146c036d0b9c1267a7aa9ef220bbf6198af",
+      "status": "PASS",
+      "mode": "wheel",
+      "python": "3.11.18",
+      "system": "Windows",
+      "cell": "windows311"
+    },
+    {
+      "filename": "verisight-0.1.0.tar.gz",
+      "sha256": "c72c4abd97063615b8a34bea99e7fb452d7b8b7e65407d811836657e8712579b",
+      "status": "PASS",
+      "mode": "sdist",
+      "python": "3.11.18",
+      "system": "Windows",
+      "cell": "windows311"
+    },
+    {
+      "filename": "verisight-0.1.0-py3-none-any.whl",
+      "sha256": "804c7e3cdfb1c03d31c4c1f07f008146c036d0b9c1267a7aa9ef220bbf6198af",
+      "status": "PASS",
+      "mode": "wheel",
+      "python": "3.13.14",
+      "system": "Windows",
+      "cell": "windows313"
+    },
+    {
+      "filename": "verisight-0.1.0.tar.gz",
+      "sha256": "c72c4abd97063615b8a34bea99e7fb452d7b8b7e65407d811836657e8712579b",
+      "status": "PASS",
+      "mode": "sdist",
+      "python": "3.13.14",
+      "system": "Windows",
+      "cell": "windows313"
+    },
+    {
+      "filename": "verisight-0.1.0-py3-none-any.whl",
+      "sha256": "804c7e3cdfb1c03d31c4c1f07f008146c036d0b9c1267a7aa9ef220bbf6198af",
+      "status": "PASS",
+      "mode": "wheel",
+      "python": "3.11.18",
+      "system": "Linux",
+      "cell": "ubuntu311"
+    },
+    {
+      "filename": "verisight-0.1.0.tar.gz",
+      "sha256": "c72c4abd97063615b8a34bea99e7fb452d7b8b7e65407d811836657e8712579b",
+      "status": "PASS",
+      "mode": "sdist",
+      "python": "3.11.18",
+      "system": "Linux",
+      "cell": "ubuntu311"
+    },
+    {
+      "filename": "verisight-0.1.0-py3-none-any.whl",
+      "sha256": "804c7e3cdfb1c03d31c4c1f07f008146c036d0b9c1267a7aa9ef220bbf6198af",
+      "status": "PASS",
+      "mode": "wheel",
+      "python": "3.13.18",
+      "system": "Linux",
+      "cell": "ubuntu313"
+    },
+    {
+      "filename": "verisight-0.1.0.tar.gz",
+      "sha256": "c72c4abd97063615b8a34bea99e7fb452d7b8b7e65407d811836657e8712579b",
+      "status": "PASS",
+      "mode": "sdist",
+      "python": "3.13.18",
+      "system": "Linux",
+      "cell": "ubuntu313"
+    }
+  ],
+  "core_only": {
+    "status": "PASS",
+    "optional_packages_present": false,
+    "label": "pass",
+    "quality_accuracy": 1,
+    "python": "3.13.14"
+  },
+  "author_edition": {
+    "author": "Wendy-Q-W",
+    "status": "PASS",
+    "runtime_src_unchanged": true,
+    "metadata_verified": true,
+    "installations": [
+      {
+        "filename": "verisight-0.1.0-py3-none-any.whl",
+        "sha256": "50e802b1d482384de3a8b19411f22b7bac5bb74bef7b99dae6387a516208870b",
+        "status": "PASS",
+        "mode": "wheel",
+        "python": "3.13.14",
+        "system": "Windows"
+      },
+      {
+        "filename": "verisight-0.1.0.tar.gz",
+        "sha256": "d55591461d22bf4e579b828bf756d9094627d017e572f197b30a7538c7461602",
+        "status": "PASS",
+        "mode": "sdist",
+        "python": "3.13.14",
+        "system": "Windows"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "counts": {
+    "files": 178,
+    "git_blobs": 163,
+    "git_commits": 8,
+    "archive_members": 204,
+    "binary_assets": 155
+  },
+  "findings": [],
+  "scope": "Distributable files, nested packages, metadata strings and all reachable Git objects. Private dictionaries are external inputs. Heuristic checks complement maintainer review."
+}

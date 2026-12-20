@@ -1,0 +1,883 @@
+{
+  "schema_version": "1.0",
+  "scope": "Every other tracked file; distribution hashes are in DELIVERY_REPORT.md and PACKAGE_INSTALLATION_AUDIT.json.",
+  "self_excluded": "PUBLIC_FILE_MANIFEST.json (recursive self digest)",
+  "file_count": 175,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 45,
+      "sha256": "ced447a891638bf2cc804146c15fd5b0d6f511be94c9d2369e4be0e6d8abf09e"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size": 348,
+      "sha256": "87eb839ea4e43e3346aa033237480d4130100b4900b564ad3e37bebf617e4345"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "size": 245,
+      "sha256": "26f05fb576312de775a56e8c2ac0fa67c476d287427d25ed2aba5f9cceb01d4e"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "size": 259,
+      "sha256": "b309533d41789ea59c105699fe9c69d107999810dcb20e5d32097488e91cac01"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 917,
+      "sha256": "45a0e0be9ab76d855ff20022f278dac2bd4a1d1ed8775b604ed32d4dee9188d8"
+    },
+    {
+      "path": ".gitignore",
+      "size": 129,
+      "sha256": "579a7406daa3f8a3fd322e6dcba5c933de6233b56ff54048e8d4940323234392"
+    },
+    {
+      "path": "AUTHORS.md",
+      "size": 227,
+      "sha256": "a485ced453bc1c7951692d3a50afa3e97c1db455660f7212e5dfb445aec1cd45"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 456,
+      "sha256": "5abea1d4ea7ea077e31225b4be4b58a00501153e2851283de2a129f16a959519"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size": 532,
+      "sha256": "c853a7d1fcfb1eaf6c70f2f811607381c10334dc8ad84bad9e64f5d44bc3b246"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 895,
+      "sha256": "451ed2b56433993d0c7d8c91bca61eb25203f35b2ef8b1a57f12ac9653702eac"
+    },
+    {
+      "path": "DELIVERY_REPORT.md",
+      "size": 8848,
+      "sha256": "a2ab02c30ed4cab38e1439f7e3c37fe78c50f0e32f5714abb6ecf60d7f543d78"
+    },
+    {
+      "path": "GITHUB_UPLOAD_READY.md",
+      "size": 1640,
+      "sha256": "96a01a0ff75e8e2dfaff69d6e844618d01302e7a465c582ab3ab49a470cd8825"
+    },
+    {
+      "path": "LICENSE",
+      "size": 11356,
+      "sha256": "a0e56811593decf3ab43c32d4cb9ab2028a7ba640be9b21a07dba879fd6d84f2"
+    },
+    {
+      "path": "MANIFEST.in",
+      "size": 499,
+      "sha256": "040c6c487e16f3434f063a4f781f9d630638172bf25db980122b3c37df73a259"
+    },
+    {
+      "path": "NOTICE",
+      "size": 145,
+      "sha256": "96c8098e30000d968e0ec449b94fcc673dcf894434c5fa123d6ffe74991874e2"
+    },
+    {
+      "path": "PACKAGE_INSTALLATION_AUDIT.json",
+      "size": 3304,
+      "sha256": "4cd6c8c054740b1116bde33ed39b7bfc00e2583c86cead79031498e027377cfe"
+    },
+    {
+      "path": "PUBLIC_CONTENT_AUDIT.json",
+      "size": 364,
+      "sha256": "c78c3c9c100a76d506c641e0324dec1921a381d651a5513b8ee21b5aa129f9b8"
+    },
+    {
+      "path": "README.md",
+      "size": 5357,
+      "sha256": "289492c8fb4d3eaaef9c8fdd14e2726be7f5168bfde92772911a226bf6ba48a5"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "size": 5358,
+      "sha256": "e2b5ddd8ec302c36ddb4aa9d97e5541dc237f7f9645a1a9c1f51b28d632709b3"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 1468,
+      "sha256": "ce9a051ce79a2d91fa9254397da406784a1a63333166c528d695ed19626c9f24"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 2358,
+      "sha256": "4849bfc08947e0aa58dddbcd6b412df6c525334d51d4d942b6a3451134a17f46"
+    },
+    {
+      "path": "docs/acceptance/browser.json",
+      "size": 299,
+      "sha256": "82aa89589f6c05e2a0d9451cc66cea11b861b6ca7ad954a56e0cc97ec4dfd066"
+    },
+    {
+      "path": "docs/acceptance/dependency-audit.json",
+      "size": 519,
+      "sha256": "326a654db8edab5cd4c83d0f85e2b32dc65febe83fb901497b85163beaefb984"
+    },
+    {
+      "path": "docs/acceptance/full-tests.json",
+      "size": 399,
+      "sha256": "adb9f72979f115ce2b1f77d29a219e490e6422aecc317d20775d4e4331d94ee5"
+    },
+    {
+      "path": "docs/acceptance/matrix.json",
+      "size": 4083,
+      "sha256": "ab854385b0b21d12a2075b4b8111507a7045e769e83656a9476ac9b925e2ff3e"
+    },
+    {
+      "path": "docs/acceptance/performance.json",
+      "size": 701,
+      "sha256": "db46550870877b7cfaa27c73d10a9ff74c83f6008c6461f518cc50854a3c1337"
+    },
+    {
+      "path": "docs/api-reference.md",
+      "size": 2777,
+      "sha256": "93c6ae5fc5924104a3597d3b2c924cf60ad809c4164f96d166466d8448c71a9d"
+    },
+    {
+      "path": "docs/architecture.md",
+      "size": 1973,
+      "sha256": "5b0d85b5325d95793398dd43ea47d0923b84bd7bb1efdc7e4a32806eb00335b9"
+    },
+    {
+      "path": "docs/cli-reference.md",
+      "size": 1667,
+      "sha256": "ebcceb614b76a8346520ea920a03da227c4218d0dc4908e322f7fd9835427122"
+    },
+    {
+      "path": "docs/demo-script.md",
+      "size": 1102,
+      "sha256": "306529b36f5abbe0285d71a29c9039f94e4ad60a55d3016a9e6aa84629a94c26"
+    },
+    {
+      "path": "docs/dependencies.json",
+      "size": 37262,
+      "sha256": "e6f6a1e98db8520c220d002ecf9b8dc9ecbc23ce9fd5fc9acfdfc7c7e69f9648"
+    },
+    {
+      "path": "docs/deployment.md",
+      "size": 2648,
+      "sha256": "03f9c11a78c01e02293ce0a06f2cf8199ffbcd315626007892ba6a1e136897e2"
+    },
+    {
+      "path": "docs/design-decisions.md",
+      "size": 1250,
+      "sha256": "c4947a61febef336e293c9b8668fff0916fa223fc171f96b7e8ce2ed9f1fdd1e"
+    },
+    {
+      "path": "docs/evaluation.md",
+      "size": 1796,
+      "sha256": "fc460398875448a0ce5f264a670a4c3a44ec5d7ee33bf327708f980d5d9be531"
+    },
+    {
+      "path": "docs/evidence-model.md",
+      "size": 2198,
+      "sha256": "585a567e19f30574e296c52d3fd23cb55d81a94552f0c6b78e53d1cbc40c315d"
+    },
+    {
+      "path": "docs/getting-started.md",
+      "size": 1217,
+      "sha256": "8f532a670bd625933612408dbb2aa7cfdfafb35d1730d0281a6275469e355997"
+    },
+    {
+      "path": "docs/github-upload-guide.md",
+      "size": 2551,
+      "sha256": "8ee2ee0bc5f3aba330e452585f4d80de035961ecd1a2cf736d2dd5b66be16ab9"
+    },
+    {
+      "path": "docs/images/decision.png",
+      "size": 118392,
+      "sha256": "f425526d402135751fabcc78544ddb1cb578538883affa32962c7f2227cae716"
+    },
+    {
+      "path": "docs/images/evidence.png",
+      "size": 93471,
+      "sha256": "c2be9653eb7aa507cc3450a6c01baba7ad6f0cfbf9033f16d52a44654c836807"
+    },
+    {
+      "path": "docs/images/materials.png",
+      "size": 87943,
+      "sha256": "93c826e1fb497cbfe516a8cb527c1e5e7d59e28db0048e3ce52c944729d322af"
+    },
+    {
+      "path": "docs/images/overview.png",
+      "size": 155917,
+      "sha256": "1ca3306d0be8756880ea180e4a41692ba8d7040d9896c83d80040f129a66997a"
+    },
+    {
+      "path": "docs/images/quality.png",
+      "size": 124261,
+      "sha256": "8d0d84a0818a3346ff223c67bed4ccac8513796d0da64690bdca67c0eecbc9a1"
+    },
+    {
+      "path": "docs/images/regression.png",
+      "size": 139984,
+      "sha256": "2daf119afa35dcd862cd577125953818e84f2b85e2efc425a378f6bf5ef4a1a5"
+    },
+    {
+      "path": "docs/images/rules.png",
+      "size": 104375,
+      "sha256": "9964843d7c18d860cb95c0771c9964e063a8206e023ae3164feac86e8ac71cdb"
+    },
+    {
+      "path": "docs/maintainer-checklist.md",
+      "size": 1334,
+      "sha256": "c83bebc82603a82006dac49759626797fdfed029cccf9a549c5b4ae810be3e78"
+    },
+    {
+      "path": "docs/ocr-models.json",
+      "size": 1205,
+      "sha256": "965ee3a9e90b6bbb3ac5c33631397d2fbca84c2d36797dc1b6f661078e1dbe5d"
+    },
+    {
+      "path": "docs/openapi.json",
+      "size": 25392,
+      "sha256": "34048bfb84d3741a1aab6d7db2a26041705df860cc1a2dcf5fd1fb6aad7dd82d"
+    },
+    {
+      "path": "docs/portfolio-case-study.md",
+      "size": 1457,
+      "sha256": "b6294559b2c5c418048ab26202aba5e95b872faa8fedc25a8c491f1a73885f1c"
+    },
+    {
+      "path": "docs/release-notes-v0.1.0.md",
+      "size": 882,
+      "sha256": "db03c750ef4c0b4ccfc160102a72409ab80d16ba2699dcfde723175dd0baeaf3"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "size": 586,
+      "sha256": "6b3e961271e5b014e389974c1708d5b85f1ccdc5f54b347c6d140455665b1952"
+    },
+    {
+      "path": "docs/rule-language.md",
+      "size": 3122,
+      "sha256": "0664e2a4ca3d60bdd01e7c04b2c37b44e261405bf8486f973b119a429a7e1cd7"
+    },
+    {
+      "path": "docs/testing.md",
+      "size": 2050,
+      "sha256": "bcef8341ad4e37556777ca6227a8e249fd85327ed269598e77233ba76e468bad"
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "size": 1321,
+      "sha256": "1cf24c427dd2163ef8615f0cda2ea4d86f9b411a56fb8de5e6cdbde64005b71d"
+    },
+    {
+      "path": "docs/versioning.md",
+      "size": 1985,
+      "sha256": "62fbf790b8e702e6e3e4e97102939cd83e3203535190f9c5a2e62bb5bcabf09d"
+    },
+    {
+      "path": "docs/zh-CN/api-reference.md",
+      "size": 2014,
+      "sha256": "31409db8b4cf32f07a4df12d06a71ee451899f9ac232449db2350fa2d3096e05"
+    },
+    {
+      "path": "docs/zh-CN/architecture.md",
+      "size": 1588,
+      "sha256": "1821920b0f871896bac51cfe4289aa911bd6d9da7ddcfa6d7dd7dbf94e03c3f7"
+    },
+    {
+      "path": "docs/zh-CN/deployment.md",
+      "size": 1972,
+      "sha256": "7bd68766e319d9016d4d681fec958212dd5a07c12cf58496e1a1e0fc717fc30e"
+    },
+    {
+      "path": "docs/zh-CN/maintenance.md",
+      "size": 1940,
+      "sha256": "200284e0ff31a05df0f026cc8f6b1b5d51e2bbe4131341b1fa80894f26f8a96c"
+    },
+    {
+      "path": "docs/zh-CN/rule-language.md",
+      "size": 2374,
+      "sha256": "1dc715d381c195b2bc919fe4667521c1795e5ff4219bdf4ac6ca52e9e1d6a023"
+    },
+    {
+      "path": "docs/zh-CN/testing.md",
+      "size": 1599,
+      "sha256": "fe2acd40e2f48b4aefffd68418a7ba442afaf9a6e3922feca3d547a8415168bc"
+    },
+    {
+      "path": "examples/product-label-review/README.md",
+      "size": 1059,
+      "sha256": "37c403de2ba9ed0e8bf29f40715dfe8076c7d36e961f364ad3ec99b12a4f6af8"
+    },
+    {
+      "path": "examples/product-label-review/expected/cases.json",
+      "size": 101364,
+      "sha256": "2a76bf9de215ad7a03116f07dca45f133ee7f14dc5daa9460faac2c754d21261"
+    },
+    {
+      "path": "examples/product-label-review/expected/regions.json",
+      "size": 749,
+      "sha256": "8941ab6e113936a93fb5665ff2c7ee22a62697e1c6893029f3ffde4f34e2022b"
+    },
+    {
+      "path": "examples/product-label-review/expected/regression.json",
+      "size": 100266,
+      "sha256": "0e0ddb88925bbdc0fcb258dbd2153e4201f075de3866e86934e7e66375e64666"
+    },
+    {
+      "path": "examples/product-label-review/expected/structured-truth.json",
+      "size": 30,
+      "sha256": "d18021fa238e53f6afedb2f4ac645ad0eca44270eb4702eaf2fe67e77e7e30fb"
+    },
+    {
+      "path": "examples/product-label-review/facts.json",
+      "size": 879,
+      "sha256": "74cbf471762e85e54533f3de5606d792d7781405fb6c532c57165567a38943c9"
+    },
+    {
+      "path": "examples/product-label-review/materials/blank-label.png",
+      "size": 27945,
+      "sha256": "f27525f327241b5a01bf8cf5a741f8edfc0ecdf41157158e4c4801cd5e434563"
+    },
+    {
+      "path": "examples/product-label-review/materials/blurred-label.png",
+      "size": 124095,
+      "sha256": "ca9c089a0be4e3c067f969c093d0af5a48aa9609fb4ab36cbdcb6219caeedf55"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-insufficient/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-violated/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-violated/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-001-violated/support.pdf",
+      "size": 120457,
+      "sha256": "0a20dd4f11bc13c62b794d05ab80c3c86040b93fd9b96b96aa3f782ee3f24f84"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-insufficient/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-violated/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-violated/manual.pdf",
+      "size": 54094,
+      "sha256": "ee6726ecd87509a0e542d8e30cec061c3a63356b424d0cdd821adf0fbc51153a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/doc-002-violated/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-insufficient/label.png",
+      "size": 63954,
+      "sha256": "7bf727213f542253895eabafaea8db44aa13015f5bb4696ed791c3dbd1350b4b"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-violated/label.png",
+      "size": 56460,
+      "sha256": "5b4b7b71c59683a21ce49ff31ff59c722f1386f37085578bfc5e6bca4a0d90e3"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-violated/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-001-violated/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-insufficient/label.png",
+      "size": 63954,
+      "sha256": "7bf727213f542253895eabafaea8db44aa13015f5bb4696ed791c3dbd1350b4b"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-violated/label.png",
+      "size": 66291,
+      "sha256": "7961297848180861dd9b1e39e338a5378a1a84942081d1080a27da93b8218ff9"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-violated/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-002-violated/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-insufficient/label.png",
+      "size": 66230,
+      "sha256": "7e21cef2c8fb42c6787aa139c222af143c84a0f52cbe75a3348c7934af6ac447"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-violated/label.png",
+      "size": 67467,
+      "sha256": "6ace1dfcec37a8fbeed37d43614492d8ace79ec805422fd5b2330a4563bafdfc"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-violated/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-003-violated/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-insufficient/label.png",
+      "size": 64794,
+      "sha256": "c388aa304f7f9ee8ee60f8b5ce9fbf59b33f75612ea322d2b2e463896c847028"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-insufficient/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-insufficient/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-satisfied/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-satisfied/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-satisfied/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-violated/label.png",
+      "size": 64127,
+      "sha256": "a871e8f725e650588219bbcdb5b7eb57522889e5fb75ecc142d6e1b296daf3bd"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-violated/manual.pdf",
+      "size": 54182,
+      "sha256": "1a3d1d586b5761a92f2546f7db254b5f65656180753c3479074698bddc7c03af"
+    },
+    {
+      "path": "examples/product-label-review/materials/cases/label-004-violated/support.pdf",
+      "size": 120772,
+      "sha256": "2ccabf3c945115f8745fc3deffb962201ff817911409c99c1f82de54e9d4e79a"
+    },
+    {
+      "path": "examples/product-label-review/materials/label.png",
+      "size": 66379,
+      "sha256": "076cdc1fa557d5b5afbeefacefc365595931eeffb43890fd1ffd88f9f6a48bde"
+    },
+    {
+      "path": "examples/product-label-review/materials/manual.pdf",
+      "size": 54182,
+      "sha256": "25f40dac7676927e253cf1ee5f7786d179392723ca7b4de6c1223e46d3fb092e"
+    },
+    {
+      "path": "examples/product-label-review/materials/registry.json",
+      "size": 87,
+      "sha256": "f9cc2e391f74eba83718e073e7010b7ec3bb71b2c5eca2e4dd755a2f85de3eb8"
+    },
+    {
+      "path": "examples/product-label-review/materials/support.pdf",
+      "size": 120772,
+      "sha256": "098a5ee0c6f2de2f67c212ed4656b89118c722459a212284f04aa63e2366fca0"
+    },
+    {
+      "path": "examples/product-label-review/rules/rules.yaml",
+      "size": 3462,
+      "sha256": "a214c24b17dc647283706dc41b802af5bdc665318954ee9349763ed67fbf0eb4"
+    },
+    {
+      "path": "examples/product-label-review/task-evidence.json",
+      "size": 4681,
+      "sha256": "b3835b097fa6c95105c2ab5154b7d0149a5e091ff9df3f5d5f8dc31af17542b5"
+    },
+    {
+      "path": "examples/product-label-review/task-ocr.json",
+      "size": 691,
+      "sha256": "32571f7d54aa2ca4ce912fe28924d2432d2d62a3c563a60dea1b1afcbe41cb06"
+    },
+    {
+      "path": "examples/product-label-review/task.json",
+      "size": 1316,
+      "sha256": "69d3225873db381a2d5264591f4d40b42085dba1991685e07b1f7938552df6b9"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 1547,
+      "sha256": "3b3bd6b4f509d159c10d2b6d903508cd08001aca130ba1deadc6fd456432a513"
+    },
+    {
+      "path": "requirements/development-constraints.txt",
+      "size": 1343,
+      "sha256": "149c14a1fbe61b998399af943e567c8712ea52e62967890c54a11fd98931f849"
+    },
+    {
+      "path": "requirements/ocr-windows-constraints.txt",
+      "size": 1300,
+      "sha256": "5a8e898b0bdb0d46b576ec68db282237087287770403e6ee037a61e28000ec5b"
+    },
+    {
+      "path": "scripts/audit_environment.py",
+      "size": 2105,
+      "sha256": "cd1d75bc2124039da242e2e0de694b3e4aafca5578f1d33f77e6031274cddcf5"
+    },
+    {
+      "path": "scripts/benchmark.py",
+      "size": 2958,
+      "sha256": "c09646e67cd9f207a42f858e2ba0bdfb56b6923cdec0cc96235d203e78a2e2c0"
+    },
+    {
+      "path": "scripts/browser_e2e.py",
+      "size": 9301,
+      "sha256": "ae809bdbce2f4b0a32f9d4f6fefe6148af70e40b6883e2842d62dcb68ce741c3"
+    },
+    {
+      "path": "scripts/build_release.py",
+      "size": 695,
+      "sha256": "f65c415098d41594e0120fb9674aba50d7c8f40501b3dd89b6dd6a7e53aa2996"
+    },
+    {
+      "path": "scripts/export_schemas.py",
+      "size": 926,
+      "sha256": "b3999c1ba672b55c59f5f6232ede26441bdbb6e76b3a0e3eb1b44712200169e2"
+    },
+    {
+      "path": "scripts/generate_examples.py",
+      "size": 13794,
+      "sha256": "1643b1e6f36fae968420af78965f231b7fcb3c01076922fccaa5b091c34c2cd2"
+    },
+    {
+      "path": "scripts/platform_acceptance.py",
+      "size": 4091,
+      "sha256": "9dd368551dc6ef6ad33996bf1e3c268443d42dafc1a630282154afa0c155b653"
+    },
+    {
+      "path": "scripts/smoke_test.py",
+      "size": 3119,
+      "sha256": "c3846d0171b1de0f5c7367d5413c244f4a20f148fa66f1c40e7f7606660faba6"
+    },
+    {
+      "path": "scripts/verify_public_tree.py",
+      "size": 9996,
+      "sha256": "4744ff33ab375a9c3ff561551b43405bb4c22c328f3eba0ab41beef76c9b342c"
+    },
+    {
+      "path": "src/verisight/__init__.py",
+      "size": 60,
+      "sha256": "3a688c04a5ced11f16ffaf9c0af637c7d27c1c5a4e631d65c140d263b59a4c37"
+    },
+    {
+      "path": "src/verisight/__main__.py",
+      "size": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/verisight/api/__init__.py",
+      "size": 13033,
+      "sha256": "473cb8b138648ecfe22bbb8d597ced65c9bbefbde750c3f0df75c83be8dd595f"
+    },
+    {
+      "path": "src/verisight/audit/__init__.py",
+      "size": 4034,
+      "sha256": "c6f31ebf66133a2738902f00320364e40b6bfdfa2d9292883feaaf9a5cf1668e"
+    },
+    {
+      "path": "src/verisight/audit/report.py",
+      "size": 2027,
+      "sha256": "2d42a929cea25cd730bfd3ede4dd2f58ebb2581b538508ddd2673c7e33787059"
+    },
+    {
+      "path": "src/verisight/cli/__init__.py",
+      "size": 5999,
+      "sha256": "3d0fd0a20516f664211b646d01062852d3df92f12b431db2474da9f100bc6451"
+    },
+    {
+      "path": "src/verisight/compiler/__init__.py",
+      "size": 16853,
+      "sha256": "7cd4ed59c76b26484fc1283ade6b153070073f548bd10c1eef33e9c7e6d0046d"
+    },
+    {
+      "path": "src/verisight/core/__init__.py",
+      "size": 8206,
+      "sha256": "262b48dac8e18bae49297eb32696f605b13893089abc54c65aa9905d14d6a3fc"
+    },
+    {
+      "path": "src/verisight/evaluation/__init__.py",
+      "size": 6532,
+      "sha256": "34649f8e4c12aef2e9d6fb8084f1560f9c1cfd9d6f0e4b231c9af67445267ea7"
+    },
+    {
+      "path": "src/verisight/evaluation/worker.py",
+      "size": 379,
+      "sha256": "9fe18ecaa1571d8d4d83bf49c2b9fe41da75d49595ba488fb53f2f32a571ba0d"
+    },
+    {
+      "path": "src/verisight/evidence/__init__.py",
+      "size": 9429,
+      "sha256": "721f4e009a1f1892e5b256aba6eaeaeb5f6ccf23aa61509d28332ea96c5789e0"
+    },
+    {
+      "path": "src/verisight/evidence/pageworker.py",
+      "size": 664,
+      "sha256": "5c6b63f92099bcdba81ca70839b1d480da82d6ab0daa3f4d3177ef3a5b6fd16b"
+    },
+    {
+      "path": "src/verisight/evidence/worker.py",
+      "size": 7829,
+      "sha256": "0980e6683a754ac309d27cf7f30f919088985b9d64b08e2844266d3b3e1f4391"
+    },
+    {
+      "path": "src/verisight/models.py",
+      "size": 5350,
+      "sha256": "47d9179369c2f5824d3e8fe9685893e72a7792f8519b6cdf16d0a83445a95a83"
+    },
+    {
+      "path": "src/verisight/schemas/AuditResult.1.0.json",
+      "size": 8068,
+      "sha256": "900739ae06a2f616dd2832d0d298ea64856ec7a709739e171e0ba5a9997daa78"
+    },
+    {
+      "path": "src/verisight/schemas/AuditTask.1.0.json",
+      "size": 5429,
+      "sha256": "e754e1d13dcb60a4eafeaa332f8f5cd788d58d64b8de74a0cb832c443c86ee4b"
+    },
+    {
+      "path": "src/verisight/schemas/CheckResult.1.0.json",
+      "size": 1112,
+      "sha256": "2d15c709739db7e92e00b6664eac0f834956479311db1422a0c7cfb86c10f1d4"
+    },
+    {
+      "path": "src/verisight/schemas/Evidence.1.0.json",
+      "size": 1634,
+      "sha256": "a2061a5dad556ba5bb748f801151f3ceb07a33ef2680e07f3dbc74ea8221ac2a"
+    },
+    {
+      "path": "src/verisight/schemas/Fact.1.0.json",
+      "size": 1120,
+      "sha256": "510a33c9e2ef0aa9f8a59b0cd9ca0cd511160395c3d18fdfdd5e2f49616f5cf1"
+    },
+    {
+      "path": "src/verisight/schemas/Material.1.0.json",
+      "size": 1025,
+      "sha256": "516999319793a1b9f71cb6e2399ab944b5e17cdcd3f27c9ad8f5137093ab9d74"
+    },
+    {
+      "path": "src/verisight/schemas/Policy.1.1.json",
+      "size": 9321,
+      "sha256": "5bbd7ce4823f20e6e43522b2af710ed6ce565702c2bf65fef1eaf937daa0ed28"
+    },
+    {
+      "path": "src/verisight/schemas/RuleArtifact.1.0.json",
+      "size": 1184,
+      "sha256": "0d739abb9c8716b1de1c0f9f2cbad500008b89592e8413a959cb98159d001196"
+    },
+    {
+      "path": "src/verisight/util.py",
+      "size": 4790,
+      "sha256": "f6fdc1e6eb2bef2eabed1faea3a9a6c804e70ebd786d078943ec18892f956ab5"
+    },
+    {
+      "path": "src/verisight/versioning/__init__.py",
+      "size": 14103,
+      "sha256": "ad551eb77336db12d82f0e71a8099e3bb1e89c57d490be9dea56e1462d5b6695"
+    },
+    {
+      "path": "src/verisight/web/app.js",
+      "size": 9838,
+      "sha256": "34734f5f61b84bca77096af7f9925b733453d517a1ecb5c70df9941ca6e728e0"
+    },
+    {
+      "path": "src/verisight/web/index.html",
+      "size": 6531,
+      "sha256": "00cd53fd379de8303f266c782793def6efb015c3f0c70bb6c58a94fb039a4c2a"
+    },
+    {
+      "path": "src/verisight/web/style.css",
+      "size": 5080,
+      "sha256": "ad4387090967b6a48a614730feec367e4722ea1707ecbb130cf2199f2141ef96"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size": 695,
+      "sha256": "b811e445d943fe02d9ec5316454f3eabf9a034b2c8f39c83817a2692880960df"
+    },
+    {
+      "path": "tests/integration/test_examples.py",
+      "size": 3602,
+      "sha256": "92f9f2d76bb496cf4fe8f072e48af72e69d22f03f602d76918786e9aa83bcc84"
+    },
+    {
+      "path": "tests/integration/test_local_ocr.py",
+      "size": 3751,
+      "sha256": "9ddb4e363e506266e901e9aa03dbbe2091cee15937f4ce95a8a252f22359f185"
+    },
+    {
+      "path": "tests/integration/test_workflows.py",
+      "size": 10597,
+      "sha256": "7dc03f51ceda32ae7f28a584c27180c5708de5fed9aaff02876af9ebc1b1a205"
+    },
+    {
+      "path": "tests/security/test_boundaries.py",
+      "size": 8538,
+      "sha256": "ba07aa20c2d861ecd16fcb5cebd14b153e2492d698e4b81abdfd2902fd24c2c6"
+    },
+    {
+      "path": "tests/unit/test_rules.py",
+      "size": 8386,
+      "sha256": "f19b3071a16c8d98d270c2ee20726d173f847cb2fe029539783c1e45d6803ca2"
+    }
+  ]
+}

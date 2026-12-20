@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verisight"
+version = "0.1.0"
+authors = [{name = "Wendy-Q-W"}]
+maintainers = [{name = "Wendy-Q-W"}]
+description = "Evidence-driven document and product review with explicit business rules"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11,<3.14"
+dependencies = ["pydantic>=2.14.4,<3", "PyYAML>=6.0.2,<7", "regex>=2026.1.0"]
+
+[project.optional-dependencies]
+web = ["fastapi>=0.115.12,<1", "uvicorn>=0.34.2,<1", "python-multipart>=0.0.22,<1"]
+pdf = ["Pillow>=13.0.0,<14", "pypdfium2>=5.15.2,<6"]
+ocr = ["paddleocr==3.8.0", "paddlepaddle==3.3.1", "Pillow>=13.0.0,<14", "pypdfium2>=5.15.2,<6"]
+dev = ["pytest>=9.2,<10", "httpx>=0.28.1,<1", "build>=1.2,<2", "ruff>=0.14,<1", "mypy>=2.5,<3", "types-PyYAML", "psutil>=7.2,<8", "pip-audit>=2.9,<3", "playwright>=1.57,<2"]
+
+[project.scripts]
+verisight = "verisight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+verisight = ["web/*", "schemas/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider"
+testpaths = ["tests"]
+markers = ["ocr: real CPU inference using explicitly configured local models", "windows_only: requires a real Windows filesystem reparse point"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.mypy]
+python_version = "3.13"
+check_untyped_defs = true
+ignore_missing_imports = true
+exclude = ["build", ".venv", ".local"]
