@@ -1,0 +1,3512 @@
+[
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-001-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-001-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-001-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-001-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-001-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": null,
+          "value_type": "string",
+          "status": "missing_confirmed",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.0,
+            0.15,
+            1.0,
+            0.9
+          ],
+          "raw_text": "Complete label panel inspected; field absent.",
+          "normalized_value": null,
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "missing_confirmed",
+          "coverage_confirmed": true
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-001-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-001-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-001-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-001-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": null,
+          "value_type": "string",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.20833333333333334,
+            0.2861111111111111,
+            0.24583333333333332
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-001-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-001-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-001-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-002-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-002-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-002-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-002-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-002-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-864",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-864",
+          "normalized_value": "VENTA-864",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-002-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-002-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-002-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-002-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": null,
+          "value_type": "string",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.20833333333333334,
+            0.2861111111111111,
+            0.24583333333333332
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-002-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-002-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-002-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-003-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-003-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-003-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-003-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-003-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-19-42",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-19-42",
+          "normalized_value": "2027-19-42",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-003-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-003-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-003-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-003-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": null,
+          "value_type": "string",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.3458333333333333,
+            0.31833333333333336,
+            0.38333333333333336
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-003-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-003-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-003-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-001-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-001-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-001-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-001-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-001-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2026-01-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2026-01-31",
+          "normalized_value": "2026-01-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-001-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-001-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-001-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-001-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": null,
+          "value_type": "date",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-001-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-001-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-001-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-004-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-004-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-004-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-004-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-004-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Store upright.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.34944444444444445,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Store upright.",
+          "normalized_value": "Store upright.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-004-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-004-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-004-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-label-004-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": null,
+          "value_type": "string",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6208333333333333,
+            0.315,
+            0.6641666666666667
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/label-004-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/label-004-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/label-004-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-002-satisfied",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-002-satisfied/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-002-satisfied/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-002-satisfied/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "pass"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-002-violated",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": 9.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.19277777777777777,
+            0.3016666666666667
+          ],
+          "raw_text": "Supply: 9 V",
+          "normalized_value": 9.0,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-002-violated/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-002-violated/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-002-violated/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "reject"
+  },
+  {
+    "task": {
+      "schema_version": "1.0",
+      "task_id": "example-doc-002-insufficient",
+      "rule_set_id": "label-document-review",
+      "version": "1.0.0",
+      "product": {
+        "category": "portable_fan",
+        "declared_model": "VENTA-256",
+        "demo_only": false
+      },
+      "review_date": "2027-04-15",
+      "facts": [
+        {
+          "key": "label.model",
+          "value": "VENTA-256",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-0"
+          ]
+        },
+        {
+          "key": "label.made_on",
+          "value": "2027-02-14",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-1"
+          ]
+        },
+        {
+          "key": "label.warning",
+          "value": "Keep dry. Indoor use only.",
+          "value_type": "string",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-2"
+          ]
+        },
+        {
+          "key": "label.voltage",
+          "value": 12.0,
+          "value_type": "number",
+          "unit": "V",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-3"
+          ]
+        },
+        {
+          "key": "manual.voltage",
+          "value": null,
+          "value_type": "number",
+          "unit": "V",
+          "status": "unknown",
+          "evidence_ids": [
+            "annotation-4"
+          ]
+        },
+        {
+          "key": "document.valid_until",
+          "value": "2028-03-31",
+          "value_type": "date",
+          "status": "present",
+          "evidence_ids": [
+            "annotation-5"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "annotation-0",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.21083333333333334,
+            0.29333333333333333,
+            0.24333333333333335
+          ],
+          "raw_text": "Model: VENTA-256",
+          "normalized_value": "VENTA-256",
+          "fact_key": "label.model",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-1",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.34833333333333333,
+            0.32611111111111113,
+            0.38083333333333336
+          ],
+          "raw_text": "Made on: 2027-02-14",
+          "normalized_value": "2027-02-14",
+          "fact_key": "label.made_on",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-2",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.6233333333333333,
+            0.5127777777777778,
+            0.6641666666666667
+          ],
+          "raw_text": "Warning: Keep dry. Indoor use only.",
+          "normalized_value": "Keep dry. Indoor use only.",
+          "fact_key": "label.warning",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-3",
+          "material_id": "label",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.48583333333333334,
+            0.21833333333333332,
+            0.5266666666666666
+          ],
+          "raw_text": "Voltage: 12 V",
+          "normalized_value": 12.0,
+          "fact_key": "label.voltage",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-4",
+          "material_id": "manual",
+          "page_index": 0,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.20944444444444443,
+            0.3016666666666667
+          ],
+          "raw_text": "[obscured]",
+          "normalized_value": null,
+          "fact_key": "manual.voltage",
+          "extraction_method": "manual",
+          "status": "unknown",
+          "coverage_confirmed": false
+        },
+        {
+          "evidence_id": "annotation-5",
+          "material_id": "support",
+          "page_index": 1,
+          "bbox_xyxy_normalized": [
+            0.04722222222222222,
+            0.2608333333333333,
+            0.3877777777777778,
+            0.3016666666666667
+          ],
+          "raw_text": "Valid through: 2028-03-31",
+          "normalized_value": "2028-03-31",
+          "fact_key": "document.valid_until",
+          "extraction_method": "manual",
+          "status": "present",
+          "coverage_confirmed": false
+        }
+      ],
+      "materials": [
+        {
+          "material_id": "label",
+          "role": "label_photo",
+          "path": "materials/cases/doc-002-insufficient/label.png"
+        },
+        {
+          "material_id": "manual",
+          "role": "manual_document",
+          "path": "materials/cases/doc-002-insufficient/manual.pdf"
+        },
+        {
+          "material_id": "support",
+          "role": "supporting_document",
+          "path": "materials/cases/doc-002-insufficient/support.pdf"
+        }
+      ],
+      "provider": "structured"
+    },
+    "expected": "ambiguous"
+  }
+]

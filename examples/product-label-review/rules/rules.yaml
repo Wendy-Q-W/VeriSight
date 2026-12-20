@@ -1,0 +1,156 @@
+schema_version: '1.1'
+rule_set_id: label-document-review
+version: 1.0.0
+description: 'Original project examples: explicit label and document review preferences.'
+fields:
+  product.category:
+    value_type: string
+  product.declared_model:
+    value_type: string
+  product.demo_only:
+    value_type: boolean
+  label.model:
+    value_type: string
+  label.made_on:
+    value_type: string
+  label.warning:
+    value_type: string
+  label.voltage:
+    value_type: number
+    unit: V
+  manual.voltage:
+    value_type: number
+    unit: V
+  document.valid_until:
+    value_type: date
+extractors:
+- key: label.model
+  role: label_photo
+  prefix: 'Model:'
+  value_type: string
+- key: label.made_on
+  role: label_photo
+  prefix: 'Made on:'
+  value_type: string
+- key: label.warning
+  role: label_photo
+  prefix: 'Warning:'
+  value_type: string
+- key: label.voltage
+  role: label_photo
+  prefix: 'Voltage:'
+  value_type: number
+  unit: V
+- key: manual.voltage
+  role: manual_document
+  prefix: 'Supply:'
+  value_type: number
+  unit: V
+- key: document.valid_until
+  role: supporting_document
+  prefix: 'Valid through:'
+  value_type: date
+checks:
+- id: LABEL-001
+  description: The product label states a model identifier.
+  requirements:
+    op: required
+    fact: label.model
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous
+- id: LABEL-002
+  description: The label and registry model identifiers agree.
+  depends_on:
+  - LABEL-001
+  requirements:
+    op: all
+    children:
+    - op: eq_normalized
+      left: product.declared_model
+      right: label.model
+    - op: not
+      children:
+      - op: equals
+        left: label.model
+        value: ''
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous
+- id: LABEL-003
+  description: The manufacture date is a valid ISO calendar date.
+  requirements:
+    op: all
+    children:
+    - op: regex
+      left: label.made_on
+      value: '[0-9]{4}-[0-9]{2}-[0-9]{2}'
+    - op: date_valid
+      left: label.made_on
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous
+- id: DOC-001
+  description: The support document remains current on the chosen review date.
+  unless:
+    field: product.demo_only
+    op: eq
+    value: true
+  requirements:
+    op: date_after
+    left: document.valid_until
+    right: review_date
+    inclusive: true
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous
+- id: LABEL-004
+  description: The warning includes our handling instruction.
+  requirements:
+    op: all
+    children:
+    - op: required
+      fact: label.warning
+    - op: contains
+      left: label.warning
+      value: Keep dry
+      case_sensitive: false
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous
+- id: DOC-002
+  description: The manual and label list the same supply voltage.
+  requirements:
+    op: numeric_compare
+    left: label.voltage
+    right: manual.voltage
+    comparison: eq
+    unit: V
+    tolerance: 0.0
+  version: 1.0.0
+  applicability:
+    left: product.category
+    op: equals
+    value: portable_fan
+  evidence_roles: []
+  on_unknown: ambiguous

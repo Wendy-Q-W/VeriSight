@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "task_id": "example-local-ocr",
+  "rule_set_id": "label-document-review",
+  "version": "1.0.0",
+  "product": {
+    "category": "portable_fan",
+    "declared_model": "VENTA-256",
+    "demo_only": false
+  },
+  "review_date": "2027-04-15",
+  "facts": [],
+  "evidence": [],
+  "materials": [
+    {
+      "material_id": "label",
+      "role": "label_photo",
+      "path": "materials/label.png"
+    },
+    {
+      "material_id": "manual",
+      "role": "manual_document",
+      "path": "materials/manual.pdf"
+    },
+    {
+      "material_id": "support",
+      "role": "supporting_document",
+      "path": "materials/support.pdf"
+    }
+  ],
+  "provider": "paddleocr"
+}
